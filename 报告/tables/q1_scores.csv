@@ -1,0 +1,3 @@
+﻿rank,model,weight_policy_val,n_origins_val,n_predictions_val,mae_val,rmse_val,mean_mase_val,weight_policy_test,n_origins_test,n_predictions_test,mae_test,rmse_test,mean_mase_test
+1,AutoRidge,frozen,32,3072,0.499290317,0.961381058,1.972804653,frozen,32,3072,0.350358494,0.697264820,1.178954445
+2,SeasonalNaive,frozen,32,3072,0.508166870,1.031854120,2.000065540,frozen,32,3072,0.372719179,0.775817532,1.257608776

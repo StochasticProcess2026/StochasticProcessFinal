@@ -33,3 +33,15 @@ runs/
 asset_store/candidate/*
 asset_store/objects/*
 asset_store/trials/*
+
+# 课程原件、评测输入、临时素材和本地打包结果
+/课程资料/
+/作业要求.txt
+/*.pdf
+/*.zip
+/tmp/
+/assignment/**/train.csv
+/assignment/**/cases/
+/assignment/**/prediction.csv
+/assignment/**/catboost_info/
+/报告/~$*

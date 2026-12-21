@@ -1,0 +1,5 @@
+# Python 3.11。仅用于 run.py 和 solution.py，不需要 Wanxiang 或绘图包。
+numpy==1.26.4
+pandas==2.1.4
+scipy==1.15.3
+lightgbm==4.6.0

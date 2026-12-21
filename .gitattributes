@@ -1,0 +1,8 @@
+assignment/**/*.py text eol=lf
+assignment/q3/run.py -text
+assignment/q3/baseline.py -text
+报告/**/*.csv text eol=lf
+报告/*.md text eol=lf
+报告/*.txt text eol=lf
+报告/*.pptx binary
+报告/figures/*.png binary
