@@ -1,0 +1,109 @@
+==================== 1. 数据概况
+rows 105120 sites ['A', 'B', 'C'] days 365
+      cap      n  pmean   pmax
+site                          
+A       8  35040   1.15   5.84
+B      15  35040   1.99  12.08
+C      25  35040   2.94  19.19
+time range 2025-01-01 00:00:00 2025-12-31 23:45:00
+k stats (fixed envelope):
+  A: mean 16.30 std 5.53 p10/50/90 {0.1: 7.5, 0.5: 17.9, 0.9: 22.6}
+  B: mean 13.50 std 6.13 p10/50/90 {0.1: 5.7, 0.5: 12.9, 0.9: 22.0}
+  C: mean 12.71 std 6.26 p10/50/90 {0.1: 5.4, 0.5: 11.1, 0.9: 21.2}
+kn/k ratio: mean 1.058 median 1.017 p10 0.675 p90 1.443
+corr(kn,k) 0.831, R2 0.690
+  site A: corr(kn,k) 0.809  mean|log(k/kn)| 0.202
+  site B: corr(kn,k) 0.810  mean|log(k/kn)| 0.251
+  site C: corr(kn,k) 0.845  mean|log(k/kn)| 0.235
+persistence (by site): acf1(k), acf1(kn), acf1(ek), corr(ek_t, ek_{t-1})
+  A: k 0.576  kn 0.408  ek 0.059
+  B: k 0.637  kn 0.486  ek 0.012
+  C: k 0.589  kn 0.431  ek 0.034
+across-day: pooled corr(k_t, k_{t-1}) within site 0.600
+==================== 2. 误差分解 oracle (nMAE %)
+-- official (12 samples) --
+{'base': 1.8383, 'ktrue_b1': 1.2316, 'ktrue_b075': 1.1629, 'shape_oracle': 0.7805, 'lmd_oracle': 0.2181}
+-- rolling (768 site-days) --
+{'base': 3.3241, 'ktrue_b1': 2.0455, 'ktrue_b075': 2.1653, 'shape_oracle': 1.7926, 'lmd_oracle': 0.3265}
+corr(day nMAE_base, |log(k/kn)|): 0.716
+corr(day mean bias/true, k/kn-1): -0.767
+base day total ratio pred/true: mean 0.979 p10 0.663 p90 1.359
+baseline 3.3241 -> shape oracle 1.7926 (shape-only residual, 53.9% of baseline)
+baseline 3.3241 -> k_hat=k,beta=.75 2.1653
+baseline 3.3241 -> k_hat=k,beta=1 2.0455
+lmd oracle rolling 0.3265; official 0.2181
+==================== 3. 消融与 k 预测
+                   method  lam  beta  off_nMAE  roll_nMAE  off_kMAE  roll_kMAE  roll_kbase
+    Baseline (no history)    0  0.00    1.8383     3.3241    0.0000        NaN         NaN
+Forecast calibration only   10  0.75    1.7652     3.2995    2.7258     2.7316      2.7852
+            History 1 day   10  0.75    1.6059     3.1752    2.6528     2.5231      2.7852
+           History 3 days   10  0.75    1.5316     3.2314    2.4416     2.5962      2.7852
+       History 7-day mean   10  0.75    1.6721     3.2772    2.6755     2.6780      2.7852
+       History 7-day lags   10  0.75    1.5600     3.1865    2.5524     2.5537      2.7852
+    Multi-EWMA (proposed)   10  0.75    1.5535     3.1764    2.5445     2.5135      2.7852
+official baseline kn kMAE=3.0288 rel=25.23%
+rolling baseline kn kMAE=2.7852 rel=19.72%
+==================== 4. 显著性检验
+rolling site-day: n=768  base=3.3241 sol=3.1764 diff=-0.1477 (95%CI -0.2167,-0.0786) t=-4.20 p=3e-05 wilcoxon_p=1.2e-06 win=41.8% tie=0.0%
+rolling day-mean (n=256): n=256  base=3.3241 sol=3.1764 diff=-0.1477 (95%CI -0.2233,-0.0720) t=-3.84 p=0.00015 wilcoxon_p=0.0002 win=41.8% tie=0.0%
+by fold:
+        base     sol      sn
+fold                        
+90    4.3067  3.9983  5.4617
+122   3.5413  3.4216  5.3018
+154   3.9696  3.7607  6.0288
+186   3.7869  3.4320  4.6376
+218   2.7443  2.6044  3.2947
+250   3.0922  3.0402  5.2367
+282   2.9769  2.9626  4.1444
+314   2.1746  2.1915  2.9997
+rolling fold-mean (n=8): n=8  base=3.3241 sol=3.1764 diff=-0.1477 (95%CI -0.2604,-0.0349) t=-3.10 p=0.017 wilcoxon_p=0.023 win=12.5% tie=0.0%
+official 12 samples: n=12  base=1.8383 sol=1.5535 diff=-0.2849 (95%CI -0.6110,0.0412) t=-1.92 p=0.081 wilcoxon_p=0.077 win=25.0% tie=0.0%
+official day-mean (n=4): n=4  base=1.8383 sol=1.5535 diff=-0.2849 (95%CI -0.9262,0.3565) t=-1.41 p=0.25 wilcoxon_p=0.25 win=25.0% tie=0.0%
+official site means:
+      nmae_sn  nmae_base  nmae_sol
+site                              
+A      1.9538     1.8259    1.7150
+B      2.0780     2.0220    1.7357
+C      3.3862     1.6672    1.2097
+official overall: {'nmae_sn': 2.4727, 'nmae_base': 1.8383, 'nmae_sol': 1.5535}
+  冬季(12月): n=33 base=2.0257 sol=1.9453 rel=+4.0% t=0.84 p=0.405 win=45%
+  夏季(6-8月): n=276 base=3.5739 sol=3.3486 rel=+6.3% t=3.68 p=0.000278 win=61%
+  春季(3-5月): n=186 base=3.9331 sol=3.6963 rel=+6.0% t=2.90 p=0.00415 win=63%
+  秋季(9-11月): n=273 base=2.8135 sol=2.7969 rel=+0.6% t=0.32 p=0.749 win=53%
+==================== 5. beta / lambda
+ beta    off   roll
+ 0.00 1.8383 3.3241
+ 0.25 1.7128 3.2274
+ 0.50 1.6205 3.1776
+ 0.75 1.5535 3.1764
+ 1.00 1.5163 3.2169
+ 1.25 1.5118 3.2899
+  lam    off   roll  off_k  roll_k
+  1.0 1.5684 3.1703 2.5877  2.5172
+  3.0 1.5566 3.1719 2.5555  2.5155
+ 10.0 1.5535 3.1764 2.5445  2.5135
+ 30.0 1.5603 3.1900 2.5527  2.5161
+100.0 1.5897 3.2303 2.5804  2.5517
+  grp   n  base   sol  delta    win    rel%
+平稳(低) 256 2.851 2.618  0.234 63.281  -8.201
+   中等 256 3.497 3.143  0.354 69.141 -10.124
+突变(高) 256 3.624 3.769 -0.145 42.188   3.999
+grp2   n  base   sol    win   rel%
+   低 256 3.276 3.135 60.156 -4.312
+   中 256 3.315 3.154 56.250 -4.847
+   高 256 3.382 3.240 58.203 -4.171
+==================== 6. official cases
+site       date  nmae_sn  nmae_base  nmae_sol  bias_sol  bias_base
+   A 2025-12-07    4.847      4.502     4.072    -4.050     -4.494
+   A 2025-12-15    0.328      0.535     0.900    -0.900     -0.535
+   A 2025-12-23    0.452      0.757     0.392     0.066      0.731
+   A 2025-12-31    2.189      1.510     1.497     0.370      0.467
+   B 2025-12-07    1.824      2.985     1.840     1.811      2.985
+   B 2025-12-15    1.325      2.107     1.491    -1.466     -2.107
+   B 2025-12-23    4.620      0.630     1.028     0.794     -0.213
+   B 2025-12-31    0.543      2.366     2.583    -2.583     -2.366
+   C 2025-12-07    1.904      3.031     2.008     1.988      3.031
+   C 2025-12-15    1.851      1.024     0.949     0.694      0.811
+   C 2025-12-23    7.884      1.529     0.845    -0.075     -1.529
+   C 2025-12-31    1.906      1.084     1.037     0.990      1.050
