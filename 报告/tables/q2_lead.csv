@@ -1,0 +1,385 @@
+﻿lead,model,model_label,mae
+1,SeasonalNaive,季节性朴素法,0.000000000
+1,AutoRidge,自动岭回归,0.017689569
+1,AutoARIMA,自动 ARIMA,0.000000000
+1,AutoRandomForest,自动随机森林,0.000013128
+2,SeasonalNaive,季节性朴素法,0.000000000
+2,AutoRidge,自动岭回归,0.038229841
+2,AutoARIMA,自动 ARIMA,0.000000000
+2,AutoRandomForest,自动随机森林,0.000013128
+3,SeasonalNaive,季节性朴素法,0.000000000
+3,AutoRidge,自动岭回归,0.061177941
+3,AutoARIMA,自动 ARIMA,0.000000000
+3,AutoRandomForest,自动随机森林,0.000013128
+4,SeasonalNaive,季节性朴素法,0.000000000
+4,AutoRidge,自动岭回归,0.086130660
+4,AutoARIMA,自动 ARIMA,0.000000000
+4,AutoRandomForest,自动随机森林,0.000013128
+5,SeasonalNaive,季节性朴素法,0.000000000
+5,AutoRidge,自动岭回归,0.112719146
+5,AutoARIMA,自动 ARIMA,0.000000000
+5,AutoRandomForest,自动随机森林,0.000013128
+6,SeasonalNaive,季节性朴素法,0.000000000
+6,AutoRidge,自动岭回归,0.140604431
+6,AutoARIMA,自动 ARIMA,0.000000000
+6,AutoRandomForest,自动随机森林,0.000013128
+7,SeasonalNaive,季节性朴素法,0.000000000
+7,AutoRidge,自动岭回归,0.169473695
+7,AutoARIMA,自动 ARIMA,0.000000000
+7,AutoRandomForest,自动随机森林,0.000013128
+8,SeasonalNaive,季节性朴素法,0.000000000
+8,AutoRidge,自动岭回归,0.199037140
+8,AutoARIMA,自动 ARIMA,0.000000000
+8,AutoRandomForest,自动随机森林,0.000013128
+9,SeasonalNaive,季节性朴素法,0.000000000
+9,AutoRidge,自动岭回归,0.229025392
+9,AutoARIMA,自动 ARIMA,0.000000000
+9,AutoRandomForest,自动随机森林,0.000013128
+10,SeasonalNaive,季节性朴素法,0.000000000
+10,AutoRidge,自动岭回归,0.259187365
+10,AutoARIMA,自动 ARIMA,0.000000000
+10,AutoRandomForest,自动随机森林,0.000013128
+11,SeasonalNaive,季节性朴素法,0.000000000
+11,AutoRidge,自动岭回归,0.289288501
+11,AutoARIMA,自动 ARIMA,0.000000000
+11,AutoRandomForest,自动随机森林,0.000013128
+12,SeasonalNaive,季节性朴素法,0.000000000
+12,AutoRidge,自动岭回归,0.319109345
+12,AutoARIMA,自动 ARIMA,0.000000000
+12,AutoRandomForest,自动随机森林,0.000013128
+13,SeasonalNaive,季节性朴素法,0.000000000
+13,AutoRidge,自动岭回归,0.348444395
+13,AutoARIMA,自动 ARIMA,0.000000000
+13,AutoRandomForest,自动随机森林,0.000013128
+14,SeasonalNaive,季节性朴素法,0.000000000
+14,AutoRidge,自动岭回归,0.377101182
+14,AutoARIMA,自动 ARIMA,0.000000000
+14,AutoRandomForest,自动随机森林,0.000013128
+15,SeasonalNaive,季节性朴素法,0.004834000
+15,AutoRidge,自动岭回归,0.402298528
+15,AutoARIMA,自动 ARIMA,0.004834000
+15,AutoRandomForest,自动随机森林,0.008524412
+16,SeasonalNaive,季节性朴素法,0.038232281
+16,AutoRidge,自动岭回归,0.400966802
+16,AutoARIMA,自动 ARIMA,0.038232281
+16,AutoRandomForest,自动随机森林,0.042831663
+17,SeasonalNaive,季节性朴素法,0.061523375
+17,AutoRidge,自动岭回归,0.364798718
+17,AutoARIMA,自动 ARIMA,0.061523375
+17,AutoRandomForest,自动随机森林,0.056960666
+18,SeasonalNaive,季节性朴素法,0.079980562
+18,AutoRidge,自动岭回归,0.300721244
+18,AutoARIMA,自动 ARIMA,0.079980562
+18,AutoRandomForest,自动随机森林,0.080570303
+19,SeasonalNaive,季节性朴素法,0.092944406
+19,AutoRidge,自动岭回归,0.247420049
+19,AutoARIMA,自动 ARIMA,0.092944406
+19,AutoRandomForest,自动随机森林,0.108963336
+20,SeasonalNaive,季节性朴素法,0.145019625
+20,AutoRidge,自动岭回归,0.170628867
+20,AutoARIMA,自动 ARIMA,0.145019625
+20,AutoRandomForest,自动随机森林,0.154534286
+21,SeasonalNaive,季节性朴素法,0.216980031
+21,AutoRidge,自动岭回归,0.166978179
+21,AutoARIMA,自动 ARIMA,0.216980031
+21,AutoRandomForest,自动随机森林,0.169999386
+22,SeasonalNaive,季节性朴素法,0.235107469
+22,AutoRidge,自动岭回归,0.230384278
+22,AutoARIMA,自动 ARIMA,0.235107469
+22,AutoRandomForest,自动随机森林,0.214604062
+23,SeasonalNaive,季节性朴素法,0.378369219
+23,AutoRidge,自动岭回归,0.346351057
+23,AutoARIMA,自动 ARIMA,0.378369219
+23,AutoRandomForest,自动随机森林,0.289396414
+24,SeasonalNaive,季节性朴素法,0.422424219
+24,AutoRidge,自动岭回归,0.432847561
+24,AutoARIMA,自动 ARIMA,0.422424219
+24,AutoRandomForest,自动随机森林,0.340111626
+25,SeasonalNaive,季节性朴素法,0.414843750
+25,AutoRidge,自动岭回归,0.524844858
+25,AutoARIMA,自动 ARIMA,0.414843750
+25,AutoRandomForest,自动随机森林,0.391901057
+26,SeasonalNaive,季节性朴素法,0.446154781
+26,AutoRidge,自动岭回归,0.615358941
+26,AutoARIMA,自动 ARIMA,0.446154781
+26,AutoRandomForest,自动随机森林,0.441240028
+27,SeasonalNaive,季节性朴素法,0.558654719
+27,AutoRidge,自动岭回归,0.728258326
+27,AutoARIMA,自动 ARIMA,0.558654719
+27,AutoRandomForest,自动随机森林,0.494178366
+28,SeasonalNaive,季节性朴素法,0.693127312
+28,AutoRidge,自动岭回归,0.793961313
+28,AutoARIMA,自动 ARIMA,0.693127312
+28,AutoRandomForest,自动随机森林,0.564144246
+29,SeasonalNaive,季节性朴素法,0.872204563
+29,AutoRidge,自动岭回归,0.944092825
+29,AutoARIMA,自动 ARIMA,0.872204562
+29,AutoRandomForest,自动随机森林,0.697515030
+30,SeasonalNaive,季节性朴素法,0.861437875
+30,AutoRidge,自动岭回归,1.016467252
+30,AutoARIMA,自动 ARIMA,0.861437875
+30,AutoRandomForest,自动随机森林,0.687796097
+31,SeasonalNaive,季节性朴素法,0.833203031
+31,AutoRidge,自动岭回归,1.024206879
+31,AutoARIMA,自动 ARIMA,0.833203031
+31,AutoRandomForest,自动随机森林,0.690589871
+32,SeasonalNaive,季节性朴素法,0.701257313
+32,AutoRidge,自动岭回归,0.996360330
+32,AutoARIMA,自动 ARIMA,0.701257312
+32,AutoRandomForest,自动随机森林,0.625712496
+33,SeasonalNaive,季节性朴素法,0.863744969
+33,AutoRidge,自动岭回归,1.113020373
+33,AutoARIMA,自动 ARIMA,0.863744969
+33,AutoRandomForest,自动随机森林,0.704826723
+34,SeasonalNaive,季节性朴素法,0.873303187
+34,AutoRidge,自动岭回归,1.130610914
+34,AutoARIMA,自动 ARIMA,0.873303187
+34,AutoRandomForest,自动随机森林,0.736288903
+35,SeasonalNaive,季节性朴素法,1.010851906
+35,AutoRidge,自动岭回归,1.136630554
+35,AutoARIMA,自动 ARIMA,1.010851906
+35,AutoRandomForest,自动随机森林,0.853283439
+36,SeasonalNaive,季节性朴素法,0.733007781
+36,AutoRidge,自动岭回归,0.987070973
+36,AutoARIMA,自动 ARIMA,0.733007781
+36,AutoRandomForest,自动随机森林,0.690142990
+37,SeasonalNaive,季节性朴素法,0.856274313
+37,AutoRidge,自动岭回归,0.963693114
+37,AutoARIMA,自动 ARIMA,0.856274312
+37,AutoRandomForest,自动随机森林,0.712761103
+38,SeasonalNaive,季节性朴素法,0.956359812
+38,AutoRidge,自动岭回归,0.985282401
+38,AutoARIMA,自动 ARIMA,0.956359812
+38,AutoRandomForest,自动随机森林,0.825867821
+39,SeasonalNaive,季节性朴素法,0.995690875
+39,AutoRidge,自动岭回归,0.987992430
+39,AutoARIMA,自动 ARIMA,0.995690875
+39,AutoRandomForest,自动随机森林,0.918509561
+40,SeasonalNaive,季节性朴素法,0.794091781
+40,AutoRidge,自动岭回归,0.891351223
+40,AutoARIMA,自动 ARIMA,0.794091781
+40,AutoRandomForest,自动随机森林,0.799374399
+41,SeasonalNaive,季节性朴素法,1.017114125
+41,AutoRidge,自动岭回归,0.944426350
+41,AutoARIMA,自动 ARIMA,1.017114125
+41,AutoRandomForest,自动随机森林,0.922292447
+42,SeasonalNaive,季节性朴素法,0.936804187
+42,AutoRidge,自动岭回归,0.848432913
+42,AutoARIMA,自动 ARIMA,0.936804188
+42,AutoRandomForest,自动随机森林,0.894356422
+43,SeasonalNaive,季节性朴素法,1.135107219
+43,AutoRidge,自动岭回归,0.961042697
+43,AutoARIMA,自动 ARIMA,1.135107219
+43,AutoRandomForest,自动随机森林,0.978175416
+44,SeasonalNaive,季节性朴素法,1.112255750
+44,AutoRidge,自动岭回归,0.900626425
+44,AutoARIMA,自动 ARIMA,1.112255750
+44,AutoRandomForest,自动随机森林,0.934015703
+45,SeasonalNaive,季节性朴素法,0.923620563
+45,AutoRidge,自动岭回归,0.848007534
+45,AutoARIMA,自动 ARIMA,0.923620562
+45,AutoRandomForest,自动随机森林,0.849701334
+46,SeasonalNaive,季节性朴素法,0.894836344
+46,AutoRidge,自动岭回归,0.815705140
+46,AutoARIMA,自动 ARIMA,0.894836344
+46,AutoRandomForest,自动随机森林,0.805736717
+47,SeasonalNaive,季节性朴素法,1.016894594
+47,AutoRidge,自动岭回归,0.871898553
+47,AutoARIMA,自动 ARIMA,1.016894594
+47,AutoRandomForest,自动随机森林,0.832570670
+48,SeasonalNaive,季节性朴素法,0.926916438
+48,AutoRidge,自动岭回归,0.837241097
+48,AutoARIMA,自动 ARIMA,0.926916438
+48,AutoRandomForest,自动随机森林,0.771765409
+49,SeasonalNaive,季节性朴素法,1.173120063
+49,AutoRidge,自动岭回归,0.997750619
+49,AutoARIMA,自动 ARIMA,1.173120063
+49,AutoRandomForest,自动随机森林,0.918049944
+50,SeasonalNaive,季节性朴素法,1.129943781
+50,AutoRidge,自动岭回归,0.950848704
+50,AutoARIMA,自动 ARIMA,1.129943781
+50,AutoRandomForest,自动随机森林,0.886341319
+51,SeasonalNaive,季节性朴素法,0.937353625
+51,AutoRidge,自动岭回归,0.848197069
+51,AutoARIMA,自动 ARIMA,0.937353625
+51,AutoRandomForest,自动随机森林,0.915065142
+52,SeasonalNaive,季节性朴素法,1.006347813
+52,AutoRidge,自动岭回归,0.776594122
+52,AutoARIMA,自动 ARIMA,1.006347813
+52,AutoRandomForest,自动随机森林,0.915510875
+53,SeasonalNaive,季节性朴素法,1.101379344
+53,AutoRidge,自动岭回归,0.847034984
+53,AutoARIMA,自动 ARIMA,1.101379344
+53,AutoRandomForest,自动随机森林,0.932729996
+54,SeasonalNaive,季节性朴素法,1.063586438
+54,AutoRidge,自动岭回归,0.879006351
+54,AutoARIMA,自动 ARIMA,1.063586437
+54,AutoRandomForest,自动随机森林,0.926311496
+55,SeasonalNaive,季节性朴素法,0.812768562
+55,AutoRidge,自动岭回归,0.820220916
+55,AutoARIMA,自动 ARIMA,0.812768563
+55,AutoRandomForest,自动随机森林,0.923385642
+56,SeasonalNaive,季节性朴素法,0.696203563
+56,AutoRidge,自动岭回归,0.682707855
+56,AutoARIMA,自动 ARIMA,0.696203563
+56,AutoRandomForest,自动随机森林,0.783481760
+57,SeasonalNaive,季节性朴素法,0.805187969
+57,AutoRidge,自动岭回归,0.697857862
+57,AutoARIMA,自动 ARIMA,0.805187969
+57,AutoRandomForest,自动随机森林,0.803597539
+58,SeasonalNaive,季节性朴素法,0.941638219
+58,AutoRidge,自动岭回归,0.685674327
+58,AutoARIMA,自动 ARIMA,0.941638219
+58,AutoRandomForest,自动随机森林,0.680953239
+59,SeasonalNaive,季节性朴素法,0.728833031
+59,AutoRidge,自动岭回归,0.618432949
+59,AutoARIMA,自动 ARIMA,0.728833031
+59,AutoRandomForest,自动随机森林,0.640563464
+60,SeasonalNaive,季节性朴素法,0.660168469
+60,AutoRidge,自动岭回归,0.606633648
+60,AutoARIMA,自动 ARIMA,0.660168469
+60,AutoRandomForest,自动随机森林,0.625146137
+61,SeasonalNaive,季节性朴素法,0.550744531
+61,AutoRidge,自动岭回归,0.635056375
+61,AutoARIMA,自动 ARIMA,0.550744531
+61,AutoRandomForest,自动随机森林,0.511375653
+62,SeasonalNaive,季节性朴素法,0.573486406
+62,AutoRidge,自动岭回归,0.629799030
+62,AutoARIMA,自动 ARIMA,0.573486406
+62,AutoRandomForest,自动随机森林,0.508925874
+63,SeasonalNaive,季节性朴素法,0.400561438
+63,AutoRidge,自动岭回归,0.659907528
+63,AutoARIMA,自动 ARIMA,0.400561437
+63,AutoRandomForest,自动随机森林,0.410764454
+64,SeasonalNaive,季节性朴素法,0.334643656
+64,AutoRidge,自动岭回归,0.633794515
+64,AutoARIMA,自动 ARIMA,0.334643656
+64,AutoRandomForest,自动随机森林,0.304975812
+65,SeasonalNaive,季节性朴素法,0.278942688
+65,AutoRidge,自动岭回归,0.671518425
+65,AutoARIMA,自动 ARIMA,0.278942687
+65,AutoRandomForest,自动随机森林,0.243730132
+66,SeasonalNaive,季节性朴素法,0.169629000
+66,AutoRidge,自动岭回归,0.672542227
+66,AutoARIMA,自动 ARIMA,0.169629000
+66,AutoRandomForest,自动随机森林,0.171565803
+67,SeasonalNaive,季节性朴素法,0.119641094
+67,AutoRidge,自动岭回归,0.637173205
+67,AutoARIMA,自动 ARIMA,0.119641094
+67,AutoRandomForest,自动随机森林,0.110838096
+68,SeasonalNaive,季节性朴素法,0.081957969
+68,AutoRidge,自动岭回归,0.599113166
+68,AutoARIMA,自动 ARIMA,0.081957969
+68,AutoRandomForest,自动随机森林,0.075170101
+69,SeasonalNaive,季节性朴素法,0.069873219
+69,AutoRidge,自动岭回归,0.536371556
+69,AutoARIMA,自动 ARIMA,0.069873219
+69,AutoRandomForest,自动随机森林,0.054901038
+70,SeasonalNaive,季节性朴素法,0.035925281
+70,AutoRidge,自动岭回归,0.484298152
+70,AutoARIMA,自动 ARIMA,0.035925281
+70,AutoRandomForest,自动随机森林,0.032601307
+71,SeasonalNaive,季节性朴素法,0.005932687
+71,AutoRidge,自动岭回归,0.394266572
+71,AutoARIMA,自动 ARIMA,0.005932688
+71,AutoRandomForest,自动随机森林,0.009369102
+72,SeasonalNaive,季节性朴素法,0.000000000
+72,AutoRidge,自动岭回归,0.274397512
+72,AutoARIMA,自动 ARIMA,0.000000000
+72,AutoRandomForest,自动随机森林,0.000193870
+73,SeasonalNaive,季节性朴素法,0.000000000
+73,AutoRidge,自动岭回归,0.170159576
+73,AutoARIMA,自动 ARIMA,0.000000000
+73,AutoRandomForest,自动随机森林,0.000013128
+74,SeasonalNaive,季节性朴素法,0.000000000
+74,AutoRidge,自动岭回归,0.087016605
+74,AutoARIMA,自动 ARIMA,0.000000000
+74,AutoRandomForest,自动随机森林,0.000013128
+75,SeasonalNaive,季节性朴素法,0.000000000
+75,AutoRidge,自动岭回归,0.026614817
+75,AutoARIMA,自动 ARIMA,0.000000000
+75,AutoRandomForest,自动随机森林,0.000013128
+76,SeasonalNaive,季节性朴素法,0.000000000
+76,AutoRidge,自动岭回归,0.000853802
+76,AutoARIMA,自动 ARIMA,0.000000000
+76,AutoRandomForest,自动随机森林,0.000013128
+77,SeasonalNaive,季节性朴素法,0.000000000
+77,AutoRidge,自动岭回归,0.000000000
+77,AutoARIMA,自动 ARIMA,0.000000000
+77,AutoRandomForest,自动随机森林,0.000013128
+78,SeasonalNaive,季节性朴素法,0.000000000
+78,AutoRidge,自动岭回归,0.000000000
+78,AutoARIMA,自动 ARIMA,0.000000000
+78,AutoRandomForest,自动随机森林,0.000013128
+79,SeasonalNaive,季节性朴素法,0.000000000
+79,AutoRidge,自动岭回归,0.000000000
+79,AutoARIMA,自动 ARIMA,0.000000000
+79,AutoRandomForest,自动随机森林,0.000013128
+80,SeasonalNaive,季节性朴素法,0.000000000
+80,AutoRidge,自动岭回归,0.000000000
+80,AutoARIMA,自动 ARIMA,0.000000000
+80,AutoRandomForest,自动随机森林,0.000013128
+81,SeasonalNaive,季节性朴素法,0.000000000
+81,AutoRidge,自动岭回归,0.000000000
+81,AutoARIMA,自动 ARIMA,0.000000000
+81,AutoRandomForest,自动随机森林,0.000013128
+82,SeasonalNaive,季节性朴素法,0.000000000
+82,AutoRidge,自动岭回归,0.000000000
+82,AutoARIMA,自动 ARIMA,0.000000000
+82,AutoRandomForest,自动随机森林,0.000013128
+83,SeasonalNaive,季节性朴素法,0.000000000
+83,AutoRidge,自动岭回归,0.000000000
+83,AutoARIMA,自动 ARIMA,0.000000000
+83,AutoRandomForest,自动随机森林,0.000013128
+84,SeasonalNaive,季节性朴素法,0.000000000
+84,AutoRidge,自动岭回归,0.000000000
+84,AutoARIMA,自动 ARIMA,0.000000000
+84,AutoRandomForest,自动随机森林,0.000013128
+85,SeasonalNaive,季节性朴素法,0.000000000
+85,AutoRidge,自动岭回归,0.000000000
+85,AutoARIMA,自动 ARIMA,0.000000000
+85,AutoRandomForest,自动随机森林,0.000013128
+86,SeasonalNaive,季节性朴素法,0.000000000
+86,AutoRidge,自动岭回归,0.000000000
+86,AutoARIMA,自动 ARIMA,0.000000000
+86,AutoRandomForest,自动随机森林,0.000013128
+87,SeasonalNaive,季节性朴素法,0.000000000
+87,AutoRidge,自动岭回归,0.000000000
+87,AutoARIMA,自动 ARIMA,0.000000000
+87,AutoRandomForest,自动随机森林,0.000013128
+88,SeasonalNaive,季节性朴素法,0.000000000
+88,AutoRidge,自动岭回归,0.000000000
+88,AutoARIMA,自动 ARIMA,0.000000000
+88,AutoRandomForest,自动随机森林,0.000013128
+89,SeasonalNaive,季节性朴素法,0.000000000
+89,AutoRidge,自动岭回归,0.000000000
+89,AutoARIMA,自动 ARIMA,0.000000000
+89,AutoRandomForest,自动随机森林,0.000013128
+90,SeasonalNaive,季节性朴素法,0.000000000
+90,AutoRidge,自动岭回归,0.000000000
+90,AutoARIMA,自动 ARIMA,0.000000000
+90,AutoRandomForest,自动随机森林,0.000013128
+91,SeasonalNaive,季节性朴素法,0.000000000
+91,AutoRidge,自动岭回归,0.000000000
+91,AutoARIMA,自动 ARIMA,0.000000000
+91,AutoRandomForest,自动随机森林,0.000013128
+92,SeasonalNaive,季节性朴素法,0.000000000
+92,AutoRidge,自动岭回归,0.000000000
+92,AutoARIMA,自动 ARIMA,0.000000000
+92,AutoRandomForest,自动随机森林,0.000013128
+93,SeasonalNaive,季节性朴素法,0.000000000
+93,AutoRidge,自动岭回归,0.000000000
+93,AutoARIMA,自动 ARIMA,0.000000000
+93,AutoRandomForest,自动随机森林,0.000013128
+94,SeasonalNaive,季节性朴素法,0.000000000
+94,AutoRidge,自动岭回归,0.001645029
+94,AutoARIMA,自动 ARIMA,0.000000000
+94,AutoRandomForest,自动随机森林,0.000013128
+95,SeasonalNaive,季节性朴素法,0.000000000
+95,AutoRidge,自动岭回归,0.008386946
+95,AutoARIMA,自动 ARIMA,0.000000000
+95,AutoRandomForest,自动随机森林,0.000013128
+96,SeasonalNaive,季节性朴素法,0.000000000
+96,AutoRidge,自动岭回归,0.019535347
+96,AutoARIMA,自动 ARIMA,0.000000000
+96,AutoRandomForest,自动随机森林,0.000013128

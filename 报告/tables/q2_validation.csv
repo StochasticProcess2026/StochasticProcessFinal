@@ -1,3 +1,0 @@
-﻿model,weight_policy,n_origins,n_predictions,mae,rmse,mean_mase
-WeatherRidge,frozen,32,3072,0.342936056,0.702265780,1.363828150
-HistoryRidge,frozen,32,3072,0.527354684,0.943318790,2.078768524

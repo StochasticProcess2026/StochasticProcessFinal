@@ -1,0 +1,2 @@
+﻿split,origin,contrast,train_median,scenario,SeasonalNaive_mae,SeasonalNaive_rmse,AutoRidge_mae,AutoRidge_rmse,AutoARIMA_mae,AutoARIMA_rmse,AutoRandomForest_mae,AutoRandomForest_rmse,mean_mae,selected_reason
+test,2019-06-03 17:30:00,0.293945125,0.169885424,天气变化,0.764941396,1.379733656,0.879553068,1.330410663,0.764941396,1.379733656,0.681225105,1.266810203,0.772665241,四模型逐窗 MAE 的平均值最大

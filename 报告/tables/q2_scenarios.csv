@@ -1,13 +1,25 @@
-﻿scenario,method,windows,points,mae,rmse
-small,SeasonalNaive,16,1536,0.205403130,0.455070826
-small,AutoRidge,16,1536,0.233747110,0.479256057
-small,HistoryRidge,16,1536,0.246308805,0.399506656
-small,WeatherRidge,16,1536,0.277942116,0.438380434
-large,SeasonalNaive,16,1536,0.540035229,0.998346747
-large,AutoRidge,16,1536,0.466969878,0.861783089
-large,HistoryRidge,16,1536,0.605753223,0.905822572
-large,WeatherRidge,16,1536,0.405403373,0.667273479
-all,SeasonalNaive,32,3072,0.372719179,0.775817532
-all,AutoRidge,32,3072,0.350358494,0.697264820
-all,HistoryRidge,32,3072,0.426031014,0.700042891
-all,WeatherRidge,32,3072,0.341672745,0.564549068
+﻿split,scenario,model,model_label,n_windows,n_points,mae,rmse,win_count
+validation,稳定天气,SeasonalNaive,季节性朴素法,14,1344,0.402039434,0.962869649,6
+validation,稳定天气,AutoRidge,自动岭回归,14,1344,0.482104301,0.814562626,2
+validation,稳定天气,AutoARIMA,自动 ARIMA,14,1344,0.402039434,0.962869649,1
+validation,稳定天气,AutoRandomForest,自动随机森林,14,1344,0.347943048,0.724267858,5
+validation,天气变化,SeasonalNaive,季节性朴素法,18,1728,0.590710431,1.082473560,3
+validation,天气变化,AutoRidge,自动岭回归,18,1728,0.540642207,0.879019221,4
+validation,天气变化,AutoARIMA,自动 ARIMA,18,1728,0.590710431,1.082473560,4
+validation,天气变化,AutoRandomForest,自动随机森林,18,1728,0.491066444,0.876034453,7
+validation,全部,SeasonalNaive,季节性朴素法,32,3072,0.508166870,1.031854120,9
+validation,全部,AutoRidge,自动岭回归,32,3072,0.515031873,0.851420101,6
+validation,全部,AutoARIMA,自动 ARIMA,32,3072,0.508166870,1.031854120,5
+validation,全部,AutoRandomForest,自动随机森林,32,3072,0.428449958,0.813129555,12
+test,稳定天气,SeasonalNaive,季节性朴素法,16,1536,0.205403130,0.455070826,9
+test,稳定天气,AutoRidge,自动岭回归,16,1536,0.361090616,0.533198042,0
+test,稳定天气,AutoARIMA,自动 ARIMA,16,1536,0.205403130,0.455070826,2
+test,稳定天气,AutoRandomForest,自动随机森林,16,1536,0.206951073,0.409954453,5
+test,天气变化,SeasonalNaive,季节性朴素法,16,1536,0.540035229,0.998346747,0
+test,天气变化,AutoRidge,自动岭回归,16,1536,0.558297032,0.861194549,1
+test,天气变化,AutoARIMA,自动 ARIMA,16,1536,0.540035229,0.998346747,2
+test,天气变化,AutoRandomForest,自动随机森林,16,1536,0.452950782,0.847790898,13
+test,全部,SeasonalNaive,季节性朴素法,32,3072,0.372719179,0.775817532,9
+test,全部,AutoRidge,自动岭回归,32,3072,0.459693824,0.716224896,1
+test,全部,AutoARIMA,自动 ARIMA,32,3072,0.372719179,0.775817532,4
+test,全部,AutoRandomForest,自动随机森林,32,3072,0.329950928,0.665887400,18

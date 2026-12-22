@@ -8,9 +8,8 @@ REPORT = ROOT.parent / "报告"
 TABLES = REPORT / "tables"
 FIGURES = REPORT / "figures"
 UPSTREAM = ROOT.parent / "packages" / "energy-expert"
-Q3 = ROOT / "q3"
 
-for path in (OUT / "q1", OUT / "q2", OUT / "q3", TABLES, FIGURES):
+for path in (OUT / "q1", OUT / "q2", TABLES, FIGURES):
     path.mkdir(parents=True, exist_ok=True)
 for key in ("OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS", "OMP_NUM_THREADS"):
     os.environ[key] = "1"

@@ -2,15 +2,14 @@
 
 **[实验报告](报告/实验报告.md) · [汇报 PPT](报告/随机过程课程期末汇报.pptx) · [依赖与运行说明](报告/依赖与运行说明.md)**
 
-前一天的观测能否改善次日的功率预测？我们先在单站数据上复现官方工作流，再比较天气预报在不同条件下的作用，最后用三个模拟场站检验自己的预测方法。
+前一天的观测能否改善次日的功率预测？我们在单站数据上复现官方工作流，并比较多种预测方法在不同天气场景下的表现。
 
 | 题目 | 代码入口 | 主要结果 |
 | --- | --- | --- |
 | [第一题 · PVOD 滚动评测](assignment/q1/) | [rolling.py](assignment/q1/rolling.py) | [模型排名与测试误差](报告/tables/q1_scores.csv) |
-| [第二题 · 四种方法的误差对比](assignment/q2/) | [compare.py](assignment/q2/compare.py) | [按辐照差异分组](报告/tables/q2_scenarios.csv) |
-| [第三题 · 次日 96 点预测](assignment/q3/) | [预测算法](assignment/q3/solution.py) · [教师入口](assignment/q3/run.py) · [扩展验证](assignment/q3/evaluate.py) | [公开验证及消融实验](报告/tables/q3_scores.csv) |
+| [第二题 · 方法与场景比较](assignment/q2/) | [rolling.py](assignment/q2/rolling.py) | [分场景误差比较](报告/tables/q2_scenarios.csv) |
 
-在仓库根目录按[运行说明](报告/依赖与运行说明.md)配置 Python 3.11 并放好第三题训练数据。运行 `python assignment/reproduce.py` 复现全部；末尾加 `q1`、`q2` 或 `q3` 可单独运行。前两题直接使用本仓库的[路线 B 源码](packages/energy-expert/)，不需要第三题数据。
+在仓库根目录按[运行说明](报告/依赖与运行说明.md)配置 Python 3.11。运行 `python assignment/reproduce.py` 依次复现第一、二题；末尾加 `q1` 或 `q2` 可单独运行。第一题直接使用本仓库的[路线 B 源码](packages/energy-expert/)；两题均使用随仓库提供的 PVOD station00 数据。
 
 ---
 
