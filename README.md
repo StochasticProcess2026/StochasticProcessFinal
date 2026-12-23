@@ -1,15 +1,14 @@
 # 随机过程期末作业｜次日光伏功率预测
 
-**[实验报告](报告/实验报告.md) · [汇报 PPT](报告/随机过程课程期末汇报.pptx) · [依赖与运行说明](报告/依赖与运行说明.md)**
+**[实验报告](报告/实验报告.md) · [汇报 PPT](报告/随机过程课程期末汇报.pptx)**
 
-前一天的观测能否改善次日的功率预测？我们在单站数据上复现官方工作流，并比较多种预测方法在不同天气场景下的表现。
+| 题目 | 代码入口 | 运行环境与命令 | 主要结果 |
+| --- | --- | --- | --- |
+| 第一题 · PVOD 滚动评测 | [rolling.py](assignment/q1/rolling.py) | [第一题运行说明](assignment/q1/运行说明.md) | [验证排名与测试误差](报告/tables/q1_scores.csv) |
+| 第二题 · 方法与场景比较 | [rolling.py](assignment/q2/rolling.py) | [第二题运行说明](assignment/q2/运行说明.md) | [分场景误差](报告/tables/q2_scenarios.csv) |
+| 第三题 · 次日光伏功率预测 | [solution.py](assignment/q3/Wanxiang_PV_Student/solution.py) | [第三题运行说明](assignment/q3/运行说明.md) | [实验图表](assignment/q3/report/figures/) |
 
-| 题目 | 代码入口 | 主要结果 |
-| --- | --- | --- |
-| [第一题 · PVOD 滚动评测](assignment/q1/) | [rolling.py](assignment/q1/rolling.py) | [模型排名与测试误差](报告/tables/q1_scores.csv) |
-| [第二题 · 方法与场景比较](assignment/q2/) | [rolling.py](assignment/q2/rolling.py) | [分场景误差比较](报告/tables/q2_scenarios.csv) |
-
-在仓库根目录按[运行说明](报告/依赖与运行说明.md)配置 Python 3.11。运行 `python assignment/reproduce.py` 依次复现第一、二题；末尾加 `q1` 或 `q2` 可单独运行。第一题直接使用本仓库的[路线 B 源码](packages/energy-expert/)；两题均使用随仓库提供的 PVOD station00 数据。
+第一、二题共用仓库中的 [PVOD 数据](packages/energy-expert/dataset/PVOD/)。按第一题说明安装完整依赖后，可在仓库根目录运行 `python assignment/reproduce.py` 依次复现两题。第三题使用独立的学生包和运行环境，先进入 `assignment/q3/` 再按说明运行。
 
 ---
 

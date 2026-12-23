@@ -339,7 +339,7 @@ def draw_charts(metrics: pd.DataFrame, points: pd.DataFrame, windows: pd.DataFra
     actual = (frame_points.loc[frame_points.model == "SeasonalNaive", actual_cols]
               .drop_duplicates("ds"))
     wide = wide.merge(actual, on="ds", validate="one_to_one").sort_values("lead")
-    wide.to_csv(Q2_OUT / "q2_worst_points.csv", index=False, encoding="utf-8-sig", float_format="%.9f")
+    save_table(wide, "q2_worst_points")
     fig, axes = plt.subplots(2, 1, figsize=(10.5, 6.8), sharex=True, layout="constrained")
     plot_series(axes[0], wide, [("lmd_totalirrad", "实测总辐照度", NAVY, "-"),
                                 ("nwp_globalirrad", "NWP 总辐照度", BLUE, "--")], "辐照度（原表单位）")

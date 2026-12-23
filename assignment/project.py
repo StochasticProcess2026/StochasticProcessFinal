@@ -20,6 +20,6 @@ os.environ["PYTHONUTF8"] = "1"
 
 
 def save_table(frame, name):
-    """只导出汇总结果。逐点预测与原始标签保留在本地 outputs 中。"""
+    """导出报告引用的表格，完整逐点预测保留在本地 outputs 中。"""
     frame.to_csv(TABLES / f"{name}.csv", index=False, float_format="%.9f",
                  encoding="utf-8-sig")
